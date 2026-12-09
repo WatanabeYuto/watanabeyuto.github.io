@@ -15,7 +15,9 @@ I was born in TOYOTA city, Aichi, Japan, in 1999.
 Previously, I obtained the bachelor's and master's degrees from Kyoto University in 2022 and in 2024, respectively, where I was working with [Prof. Kazunori Sakurama](http://www.ids.sys.i.kyoto-u.ac.jp/sakurama/index_e.html) and [Prof. Toshiyuki Ohtsuka](http://www.ids.sys.i.kyoto-u.ac.jp/~ohtsuka/index.htm).
 From April 2024 to August 2024, I was a research fellow at Kyoto University funded by the JSPS Research Fellowship for Young Scientist DC1.
 I was awarded the 2024 Funai Overseas Scholarship.
-My research interests include control theory, convex and nonconvex optimization, and their underlying duality.
+
+My research interests lie at the intersection of control theory and nonconvex optimization,
+centering on the question of **how to design a globally optimal controller in the presence of nonconvexity**. Nonconvex optimization is hard to solve globally in general (even with the help of AI). I explore how to leverage intrinsic control-theoretic structures to develop methods with rigorous and powerful theoretical guarantees.
 
 In my free time, I enjoy running, juggling, and listening to music.
 
